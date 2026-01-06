@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - EduLearn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                EduLearn
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="courses.html" class="nav-link active">Courses</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="#" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-search"><i class="fas fa-search"></i></button>
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">Sign Up</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Explore Our Courses</h1>
+            <p>Find the perfect course to advance your skills</p>
+        </div>
+    </section>
+
+    <!-- Courses Page Content -->
+    <section class="courses-page">
+        <div class="container">
+            <div class="courses-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <h3>Filters</h3>
+                    
+                    <!-- Search -->
+                    <div class="filter-group">
+                        <input type="text" placeholder="Search courses..." class="search-input">
+                    </div>
+
+                    <!-- Category Filter -->
+                    <div class="filter-group">
+                        <h4>Category</h4>
+                        <label><input type="checkbox"> Web Development (250)</label>
+                        <label><input type="checkbox"> Data Science (200)</label>
+                        <label><input type="checkbox"> Design (180)</label>
+                        <label><input type="checkbox"> Business (320)</label>
+                        <label><input type="checkbox"> Mobile Dev (150)</label>
+                        <label><input type="checkbox"> Photography (120)</label>
+                    </div>
+
+                    <!-- Level Filter -->
+                    <div class="filter-group">
+                        <h4>Level</h4>
+                        <label><input type="checkbox"> Beginner</label>
+                        <label><input type="checkbox"> Intermediate</label>
+                        <label><input type="checkbox"> Advanced</label>
+                        <label><input type="checkbox"> All Levels</label>
+                    </div>
+
+                    <!-- Price Filter -->
+                    <div class="filter-group">
+                        <h4>Price</h4>
+                        <label><input type="checkbox"> Free</label>
+                        <label><input type="checkbox"> $0 - $50</label>
+                        <label><input type="checkbox"> $50 - $100</label>
+                        <label><input type="checkbox"> $100+</label>
+                    </div>
+
+                    <!-- Rating Filter -->
+                    <div class="filter-group">
+                        <h4>Rating</h4>
+                        <label>
+                            <input type="checkbox">
+                            <span class="stars-small">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </span>
+                            5.0
+                        </label>
+                        <label>
+                            <input type="checkbox">
+                            <span class="stars-small">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </span>
+                            4.0 & up
+                        </label>
+                        <label>
+                            <input type="checkbox">
+                            <span class="stars-small">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </span>
+                            3.0 & up
+                        </label>
+                    </div>
+
+                    <button class="btn btn-primary btn-full">Apply Filters</button>
+                    <button class="btn btn-outline btn-full">Clear All</button>
+                </aside>
+
+                <!-- Courses Grid -->
+                <div class="courses-main">
+                    <div class="courses-header">
+                        <p class="results-count">Showing 1,234 courses</p>
+                        <select class="sort-select">
+                            <option>Most Popular</option>
+                            <option>Highest Rated</option>
+                            <option>Newest</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                        </select>
+                    </div>
+
+                    <div class="courses-grid">
+                        <!-- Repeat course cards here - Using same structure as homepage -->
+                        <div class="course-card">
+                            <div class="course-image">
+                                <div class="image-placeholder">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <span class="course-badge">Bestseller</span>
+                            </div>
+                            <div class="course-content">
+                                <div class="course-category">Web Development</div>
+                                <h3>Complete Web Development Bootcamp 2024</h3>
+                                <p class="course-description">Master HTML, CSS, JavaScript, React, Node.js, and more.</p>
+                                <div class="course-instructor">
+                                    <img src="https://via.placeholder.com/40" alt="Instructor">
+                                    <span>Dr. Angela Yu</span>
+                                </div>
+                                <div class="course-footer">
+                                    <div class="course-rating">
+                                        <i class="fas fa-star"></i>
+                                        <span>4.8</span>
+                                        <span class="rating-count">(12,450)</span>
+                                    </div>
+                                    <div class="course-price">
+                                        <span class="old-price">$199</span>
+                                        <span class="new-price">$49.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Add more course cards as needed -->
+                        <!-- Copy the course-card structure from above -->
+                        
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn"><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">4</button>
+                        <button class="page-btn">5</button>
+                        <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-graduation-cap"></i> EduLearn</h3>
+                <p>Empowering learners worldwide with quality education.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">Instructors</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@edulearn.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Learning St</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 EduLearn. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

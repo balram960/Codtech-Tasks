@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - EduLearn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                EduLearn
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="courses.html" class="nav-link">Courses</a></li>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><a href="#" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-search"><i class="fas fa-search"></i></button>
+                <div class="user-profile">
+                    <img src="https://via.placeholder.com/40" alt="User">
+                    <span>NVL Balram</span>
+                </div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-menu">
+                <a href="#" class="menu-item active">
+                    <i class="fas fa-th-large"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-book-open"></i>
+                    <span>My Courses</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-star"></i>
+                    <span>Favorites</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-certificate"></i>
+                    <span>Certificates</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-user"></i>
+                    <span>Profile</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <div class="dashboard-header">
+                <div>
+                    <h1>Welcome back, Balram! 👋</h1>
+                    <p>Continue your learning journey</p>
+                </div>
+                <button class="btn btn-primary">
+                    <i class="fas fa-plus"></i> Enroll New Course
+                </button>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #667eea;">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>8</h3>
+                        <p>Enrolled Courses</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #f093fb;">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>45.5</h3>
+                        <p>Learning Hours</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #4facfe;">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>3</h3>
+                        <p>Completed</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #43e97b;">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3>3</h3>
+                        <p>Certificates</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Continue Learning -->
+            <section class="dashboard-section">
+                <h2>Continue Learning</h2>
+                <div class="progress-courses">
+                    <!-- Progress Course Card 1 -->
+                    <div class="progress-course-card">
+                        <div class="progress-course-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="progress-course-content">
+                            <div class="course-category">Web Development</div>
+                            <h3>Complete Web Development Bootcamp</h3>
+                            <div class="progress-info">
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar" style="width: 65%"></div>
+                                </div>
+                                <span class="progress-text">65% Complete</span>
+                            </div>
+                            <div class="course-meta">
+                                <span><i class="fas fa-video"></i> 45/70 Lessons</span>
+                                <span><i class="fas fa-clock"></i> 8 hours left</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">Continue Learning</button>
+                        </div>
+                    </div>
+
+                    <!-- Progress Course Card 2 -->
+                    <div class="progress-course-card">
+                        <div class="progress-course-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="progress-course-content">
+                            <div class="course-category">Data Science</div>
+                            <h3>Machine Learning A-Z</h3>
+                            <div class="progress-info">
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar" style="width: 40%"></div>
+                                </div>
+                                <span class="progress-text">40% Complete</span>
+                            </div>
+                            <div class="course-meta">
+                                <span><i class="fas fa-video"></i> 28/65 Lessons</span>
+                                <span><i class="fas fa-clock"></i> 12 hours left</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">Continue Learning</button>
+                        </div>
+                    </div>
+
+                    <!-- Progress Course Card 3 -->
+                    <div class="progress-course-card">
+                        <div class="progress-course-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-paint-brush"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play-circle"></i>
+                            </div>
+                        </div>
+                        <div class="progress-course-content">
+                            <div class="course-category">Design</div>
+                            <h3>UI/UX Design Masterclass</h3>
+                            <div class="progress-info">
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar" style="width: 80%"></div>
+                                </div>
+                                <span class="progress-text">80% Complete</span>
+                            </div>
+                            <div class="course-meta">
+                                <span><i class="fas fa-video"></i> 40/50 Lessons</span>
+                                <span><i class="fas fa-clock"></i> 3 hours left</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary">Continue Learning</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Learning Activity -->
+            <div class="dashboard-grid">
+                <section class="dashboard-section">
+                    <h2>Learning Activity</h2>
+                    <div class="activity-chart">
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                            <p>Weekly Learning Progress</p>
+                            <div class="chart-bars">
+                                <div class="bar" style="height: 60%"><span>Mon</span></div>
+                                <div class="bar" style="height: 80%"><span>Tue</span></div>
+                                <div class="bar" style="height: 45%"><span>Wed</span></div>
+                                <div class="bar" style="height: 90%"><span>Thu</span></div>
+                                <div class="bar" style="height: 70%"><span>Fri</span></div>
+                                <div class="bar" style="height: 30%"><span>Sat</span></div>
+                                <div class="bar" style="height: 50%"><span>Sun</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="dashboard-section">
+                    <h2>Recent Achievements</h2>
+                    <div class="achievements">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>First Course Completed</h4>
+                                <p>Completed your first course</p>
+                                <span class="achievement-date">2 days ago</span>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>7-Day Streak</h4>
+                                <p>Learned for 7 days in a row</p>
+                                <span class="achievement-date">1 week ago</span>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="achievement-info">
+                                <h4>Perfect Score</h4>
+                                <p>Got 100% on a quiz</p>
+                                <span class="achievement-date">3 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Recommended Courses -->
+            <section class="dashboard-section">
+                <div class="section-header">
+                    <h2>Recommended For You</h2>
+                    <a href="courses.html" class="view-all-link">View All</a>
+                </div>
+                <div class="recommended-courses">
+                    <div class="course-card-small">
+                        <div class="course-image-small">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="course-info-small">
+                            <h4>iOS Development</h4>
+                            <p>Build professional iOS apps</p>
+                            <div class="rating-small">
+                                <i class="fas fa-star"></i> 4.8 (3,420)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-card-small">
+                        <div class="course-image-small">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="course-info-small">
+                            <h4>Digital Marketing</h4>
+                            <p>Master online marketing</p>
+                            <div class="rating-small">
+                                <i class="fas fa-star"></i> 4.7 (5,210)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-card-small">
+                        <div class="course-image-small">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="course-info-small">
+                            <h4>AWS Certification</h4>
+                            <p>Prepare for AWS exams</p>
+                            <div class="rating-small">
+                                <i class="fas fa-star"></i> 4.9 (8,150)
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-card-small">
+                        <div class="course-image-small">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="course-info-small">
+                            <h4>AI & Deep Learning</h4>
+                            <p>Master neural networks</p>
+                            <div class="rating-small">
+                                <i class="fas fa-star"></i> 4.8 (6,340)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

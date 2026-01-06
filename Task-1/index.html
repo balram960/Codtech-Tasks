@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-wrapper">
+            <div class="quiz-header">
+                <h1>JavaScript Quiz Challenge</h1>
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <p class="question-counter">Question <span id="current">1</span> of <span id="total">10</span></p>
+            </div>
+
+            <div id="quiz-content">
+                <div class="question-container">
+                    <h2 id="question">Question will appear here</h2>
+                </div>
+
+                <div class="options-container" id="options">
+                </div>
+
+                <div class="quiz-footer">
+                    <button id="next-btn" class="btn" disabled>Next Question</button>
+                </div>
+            </div>
+
+            <div id="result-container" class="hidden">
+                <div class="result-content">
+                    <h2>Quiz Completed! 🎉</h2>
+                    <div class="score-circle">
+                        <span id="final-score">0</span>
+                        <span class="score-label">/ 10</span>
+                    </div>
+                    <p id="result-message"></p>
+                    <div class="result-details">
+                        <p>Correct Answers: <span id="correct-count">0</span></p>
+                        <p>Wrong Answers: <span id="wrong-count">0</span></p>
+                        <p>Accuracy: <span id="accuracy">0</span>%</p>
+                    </div>
+                    <button id="restart-btn" class="btn">Restart Quiz</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

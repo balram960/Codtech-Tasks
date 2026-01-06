@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Online Learning Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                EduLearn
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="courses.html" class="nav-link">Courses</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-search"><i class="fas fa-search"></i></button>
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">Sign Up</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Learn Without Limits</h1>
+                <p>Start, switch, or advance your career with thousands of courses, Professional Certificates, and degrees from world-class universities and companies.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Explore Courses</button>
+                    <button class="btn btn-secondary">Watch Demo</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>50K+</h3>
+                        <p>Active Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>1000+</h3>
+                        <p>Online Courses</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Expert Instructors</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <p>Watch Introduction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Popular Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>250+ Courses</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>Design</h3>
+                    <p>180+ Courses</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Business</h3>
+                    <p>320+ Courses</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobile Development</h3>
+                    <p>150+ Courses</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Data Science</h3>
+                    <p>200+ Courses</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-camera"></i>
+                    <h3>Photography</h3>
+                    <p>120+ Courses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Courses</h2>
+                <div class="filter-tabs">
+                    <button class="tab-btn active" data-category="all">All</button>
+                    <button class="tab-btn" data-category="popular">Popular</button>
+                    <button class="tab-btn" data-category="trending">Trending</button>
+                    <button class="tab-btn" data-category="new">New</button>
+                </div>
+            </div>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <span class="course-badge">Bestseller</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Web Development</div>
+                        <h3>Complete Web Development Bootcamp 2024</h3>
+                        <p class="course-description">Master HTML, CSS, JavaScript, React, Node.js, and more in this comprehensive course.</p>
+                        <div class="course-instructor">
+                            <img src="https://via.placeholder.com/40" alt="Instructor">
+                            <span>Dr. Angela Yu</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="rating-count">(12,450)</span>
+                            </div>
+                            <div class="course-price">
+                                <span class="old-price">$199</span>
+                                <span class="new-price">$49.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <span class="course-badge trending">Trending</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Data Science</div>
+                        <h3>Machine Learning A-Z: Python & R</h3>
+                        <p class="course-description">Learn to create Machine Learning algorithms with Python and R from industry experts.</p>
+                        <div class="course-instructor">
+                            <img src="https://via.placeholder.com/40" alt="Instructor">
+                            <span>Kirill Eremenko</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(18,230)</span>
+                            </div>
+                            <div class="course-price">
+                                <span class="old-price">$149</span>
+                                <span class="new-price">$39.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <span class="course-badge new">New</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Design</div>
+                        <h3>UI/UX Design Masterclass 2024</h3>
+                        <p class="course-description">Complete guide to UI/UX design using Figma, Adobe XD, and modern design principles.</p>
+                        <div class="course-instructor">
+                            <img src="https://via.placeholder.com/40" alt="Instructor">
+                            <span>Daniel Scott</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                                <span class="rating-count">(8,650)</span>
+                            </div>
+                            <div class="course-price">
+                                <span class="old-price">$129</span>
+                                <span class="new-price">$34.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <span class="course-badge">Bestseller</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Mobile Development</div>
+                        <h3>iOS & Swift Complete Developer Course</h3>
+                        <p class="course-description">Learn iOS app development with Swift 5 and build professional iOS applications.</p>
+                        <div class="course-instructor">
+                            <img src="https://via.placeholder.com/40" alt="Instructor">
+                            <span>Rob Percival</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                                <span class="rating-count">(9,840)</span>
+                            </div>
+                            <div class="course-price">
+                                <span class="old-price">$179</span>
+                                <span class="new-price">$44.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <span class="course-badge trending">Trending</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Business</div>
+                        <h3>Digital Marketing Masterclass</h3>
+                        <p class="course-description">Complete digital marketing course covering SEO, social media, email marketing, and more.</p>
+                        <div class="course-instructor">
+                            <img src="https://via.placeholder.com/40" alt="Instructor">
+                            <span>Phil Ebiner</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="rating-count">(15,620)</span>
+                            </div>
+                            <div class="course-price">
+                                <span class="old-price">$159</span>
+                                <span class="new-price">$42.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <span class="course-badge new">New</span>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">Cloud Computing</div>
+                        <h3>AWS Certified Solutions Architect</h3>
+                        <p class="course-description">Prepare for AWS certification with hands-on projects and real-world scenarios.</p>
+                        <div class="course-instructor">
+                            <img src="https://via.placeholder.com/40" alt="Instructor">
+                            <span>Stephane Maarek</span>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(22,150)</span>
+                            </div>
+                            <div class="course-price">
+                                <span class="old-price">$189</span>
+                                <span class="new-price">$54.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="courses.html" class="btn btn-outline">View All Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose EduLearn?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-users-cog"></i>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from industry professionals with years of real-world experience.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-infinity"></i>
+                    <h3>Lifetime Access</h3>
+                    <p>Get lifetime access to all course materials and future updates.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Certification</h3>
+                    <p>Earn certificates upon completion to boost your career prospects.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Get help anytime with our dedicated support team.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Students Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"EduLearn transformed my career! The courses are comprehensive and the instructors are amazing. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://via.placeholder.com/60" alt="Student">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>Web Developer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The best investment I've made in my education. The platform is easy to use and the content is top-notch."</p>
+                    <div class="testimonial-author">
+                        <img src="https://via.placeholder.com/60" alt="Student">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <span>Data Scientist</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"I landed my dream job after completing the courses here. The skills I learned were exactly what employers wanted."</p>
+                    <div class="testimonial-author">
+                        <img src="https://via.placeholder.com/60" alt="Student">
+                        <div>
+                            <h4>Emily Rodriguez</h4>
+                            <span>UX Designer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-graduation-cap"></i> EduLearn</h3>
+                <p>Empowering learners worldwide with quality education and skills for the future.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">Instructors</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fas fa-envelope"></i> info@edulearn.com</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Learning St, Education City</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 EduLearn. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
